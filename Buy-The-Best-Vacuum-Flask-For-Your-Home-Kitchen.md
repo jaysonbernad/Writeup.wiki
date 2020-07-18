@@ -6,13 +6,10 @@ A product like vacuum flask has evolved over the years and now comes with multip
 **Key factors to keep in mind**
 When you are shopping for these coffee vacuum flasks, here are a few pointers you should keep in mind:
 
-# A vacuum should technically be made of a stainless steel body with a glass wall on the inside. Moreover, there should be a vacuum between the interior and exterior wall of the vacuum, so that your beverage stays at a constant temperature and is not spoiled over time.
-
-# Your vacuum will be of no use to you if it does not retain the temperature of the beverage. It must keep the hot coffee hot and cold drink cool. In addition, its outer body should also be temperature resistant or it may cause burns and make the handling of the vacuum very difficult and inconvenient.
-
-# It is not possible for a customer to keep a check on the manufacturing process. Therefore, the government intervenes and ascertains certain fixed standards for each product to pass its quality certification. And if it passes the standard government sanctions, the product is awarded with a quality certificate. You should only buy products that have been issued this certificate to be certain about its quality and standards before purchasing it.
-
-# A good brand manufactures products with customer satisfaction as its priority and avoids compromising on quality. It stands behind its products, even after the sale by offering warranty.
+* A vacuum should technically be made of a stainless steel body with a glass wall on the inside. Moreover, there should be a vacuum between the interior and exterior wall of the vacuum, so that your beverage stays at a constant temperature and is not spoiled over time.
+* Your vacuum will be of no use to you if it does not retain the temperature of the beverage. It must keep the hot coffee hot and cold drink cool. In addition, its outer body should also be temperature resistant or it may cause burns and make the handling of the vacuum very difficult and inconvenient.
+* It is not possible for a customer to keep a check on the manufacturing process. Therefore, the government intervenes and ascertains certain fixed standards for each product to pass its quality certification. And if it passes the standard government sanctions, the product is awarded with a quality certificate. You should only buy products that have been issued this certificate to be certain about its quality and standards before purchasing it.
+* A good brand manufactures products with customer satisfaction as its priority and avoids compromising on quality. It stands behind its products, even after the sale by offering warranty.
 
 **Pick the reputed brand**
 Those being said, keep the above referred factors on your checklist and make quality a priority to get the best vacuum for your coffee. A product like vacuum flask has evolved over the years and now comes with multiple utilities. Customers are becoming more aware, which proves to be challenging for the manufacturers. Now, the consumers are more than ready to pay a little extra for added comfort. The consumer wants the best blend of quality and latest trends combined together. Hence do not hesitate to browse the website bestvacuumflask.com which offers a good value for your money. 
