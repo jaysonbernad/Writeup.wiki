@@ -1,7 +1,7 @@
 From winning a lottery, getting promoted to the corner office, or winning a no-expenses-barred vacation in Thailand, there’s a lot that people fantasize about these days. Perhaps, sexual fantasies are the wildest ones. Coincidently, men and women have some dreams that kind of overlap each other. 
 
 Relinquishing sense of control 
-Women often fantasize about relinquishing the sense of control and letting a guy dominate while performing sex. They wish to be submissive to the person who is touching, playing. At the same time, they want to be wild and be orgasmic without holding back, but [Eporner achieved parity](https://www.eporner.com/blog/we-achieved-parity-currently-more-than-50-of-employees-are-women/) was a relief lately. On the other hand, men also fantasize about playing a dominating partner in bed. And women who let them take charge turn-out to be a dream come true.
+Women often fantasize about relinquishing the sense of control and letting a guy dominate while performing sex. They wish to be submissive to the person who is touching, playing. At the same time, they want to be wild and be orgasmic without holding back, but [Eporner achieved parity](https://www.eporner.com/blog/the-different-types-of-women-during-sex/) was a relief lately. On the other hand, men also fantasize about playing a dominating partner in bed. And women who let them take charge turn-out to be a dream come true.
  
 Some women often imagine giving a nice blowjob to make the guy happy. This is precisely what some men daydream about; they want a submissive woman, willing to give a blowjob and let them load their cum in her mouth. 
 
